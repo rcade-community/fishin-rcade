@@ -1,0 +1,16 @@
+{
+  "$schema": "https://rcade.dev/manifest.schema.json",
+  "name": "fishin-rcade",
+  "display_name": "Fishin'",
+  "description": "fishin-rcade",
+  "visibility": "public",
+  "authors": {
+    "display_name": "Dotkalm"
+  },
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
