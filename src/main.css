@@ -18,12 +18,15 @@
     font-size: 5rem;
     transform: rotate3d(1, 0, -1, 45deg) translate3d(-4rem, 7rem, 10px);
 }
-svg #odd{
-    animation: odd 10s infinite
-
+svg .odd{
+    animation: odd 10s infinite;
+    transform-box: fill-box;
+    transform-origin: center;
 }
-svg #even{
-    animation: even 8s infinite
+svg .even{
+    animation: even 8s infinite;
+    transform-box: fill-box;
+    transform-origin: center;
 }
 @keyframes odd{
     0% {transform: translatex(0rem)}
@@ -81,10 +84,6 @@ svg #even{
     width: 4rem;
     /* transform: translateY(-4rem); */
 }
-#wavesClass{
-    display: none;
-    transform: scaleX(1.11);
-}
 #fishInWater{
     animation: fishy 12s infinite;
 }
@@ -96,4 +95,37 @@ svg #even{
     100% {
         transform: translate3d(15rem, 9rem, 10rem)
     }
+}
+.wavesClass {
+    transform: translateY(-3.8rem);
+    display: flex;
+}
+
+#hook{
+    font-size: 10vw;
+    z-index: 100;
+    position: relative;
+}
+.fishhookcontainer{
+    visibility: hidden;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    top: -12rem;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 50ms ease-in-out, visibility 600ms;
+}
+.fishhookcontainer.visible{
+    visibility: visible;
+    opacity: 1;
+}
+#fishinline{
+    background-color: gold;
+    min-width: 1px;
+    min-height: 20rem;
+    z-index: 1000;
+    transform: translateY(.8rem);
 }

@@ -5,6 +5,7 @@
         "module": "ESNext",
         "lib": ["ES2020", "DOM", "DOM.Iterable"],
         "skipLibCheck": true,
+        "ignoreDeprecations": "6.0",
 
         /* Bundler mode */
         "moduleResolution": "bundler",
@@ -17,7 +18,16 @@
         "strict": true,
         "noUnusedLocals": true,
         "noUnusedParameters": true,
-        "noFallthroughCasesInSwitch": true
+        "noFallthroughCasesInSwitch": true,
+
+        /* Path Aliases */
+        "baseUrl": ".",
+        "paths": {
+            "@/types/*": ["src/types/*"],
+            "@/utils/*": ["src/utils/*"],
+            "@/constants/*": ["src/constants/*"],
+            "@/components/*": ["src/components/*"]
+        }
     },
     "include": ["src"]
 }
